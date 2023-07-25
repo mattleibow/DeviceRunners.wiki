@@ -1,4 +1,4 @@
-## Reprequisites
+## Prerequisites
 
 Before running any tests on the CLI, you will need the XHarness .NET tool. For more information as to what that is and what it does, see the [Using XXarness](https://github.com/mattleibow/DeviceRunners/wiki/Using-XHarness) wiki.
 
