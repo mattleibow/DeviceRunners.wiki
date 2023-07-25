@@ -9,7 +9,7 @@
 
 
 ### Visual Runners
-* [IDE](https://github.com/mattleibow/DeviceRunners/wiki/Visual-Runner-%E2%80%90-IDE)   
+* [IDE](https://github.com/mattleibow/DeviceRunners/wiki/Visual-Runner-in-the-IDE)   
 
 ### CLI Runners
 * [Using XHarness](https://github.com/mattleibow/DeviceRunners/wiki/Using-XHarness)
