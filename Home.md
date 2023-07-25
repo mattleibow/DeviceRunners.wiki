@@ -9,4 +9,4 @@ Every single contribution of yours will improve and strengthen the performance o
 
 # Feedback and Requests
 
-Please use [GitHub Issues](https://github.com/mattleibow/DeviceRunners/issues) for bug reports and feature requests. You can also chat with community members about the project in our [Community Discord](https://aka.ms/dotnet-discord) channel, which is `xamarin-community-toolkit` for now.
+Please use [GitHub Issues](https://github.com/mattleibow/DeviceRunners/issues) for bug reports and feature requests. You can also chat with community members about the project in our [Community Discord](https://aka.ms/dotnet-discord) channel, which is `xamarin-community-toolkit` for now. There is also the [GitHub discussions](https://github.com/mattleibow/DeviceRunners/discussions) for topics relating to the use and development of this library.
