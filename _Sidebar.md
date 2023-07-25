@@ -6,6 +6,7 @@
 ## Usage
 * [Getting Started](https://github.com/mattleibow/DeviceRunners/wiki/Getting-Started)   
 * [Preview Packages](https://github.com/mattleibow/DeviceRunners/wiki/Preview-Packages)   
+* [UI Tests](https://github.com/mattleibow/DeviceRunners/wiki/UI-Tests)   
 
 
 ### Visual Runners
