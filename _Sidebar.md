@@ -14,8 +14,8 @@
 ### CLI Runners
 * [Using XHarness](https://github.com/mattleibow/DeviceRunners/wiki/Using-XHarness)
 * [iOS - XHarness](https://github.com/mattleibow/DeviceRunners/wiki/Getting-Started)   
-* [Android - Xharness](https://github.com/mattleibow/DeviceRunners/wiki/Preview-Packages)  
-* [Mac Catalyst - Xharness](https://github.com/mattleibow/DeviceRunners/wiki/Preview-Packages)  
+* [Android - XHarness](https://github.com/mattleibow/DeviceRunners/wiki/Preview-Packages)  
+* [Mac Catalyst - XhHarness](https://github.com/mattleibow/DeviceRunners/wiki/Preview-Packages)  
 * [Windows - PowerShell](https://github.com/mattleibow/DeviceRunners/wiki/Preview-Packages)  
 
 ## Contribution
