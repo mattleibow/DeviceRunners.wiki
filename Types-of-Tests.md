@@ -2,7 +2,7 @@ There are 3 types of tests:
 
 * [Plain Unit Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests/_edit#plain-unit-tests)
 * [On-Device Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests/_edit#on-device-testing-using-devicerunners)
-* [UI Automation Tests)[https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests/_edit#ui-automation-tests}
+* [UI Automation Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests/_edit#ui-automation-tests)
 
 ## Plain Unit Tests
 
