@@ -1,6 +1,8 @@
 There are 3 types of tests:
 
-* [Plain Unit Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests)
+* [Plain Unit Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests/_edit#plain-unit-tests)
+* [On-Device Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests/_edit#on-device-testing-using-devicerunners)
+* [UI Automation Tests)[https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests/_edit#ui-automation-tests}
 
 ## Plain Unit Tests
 
@@ -114,7 +116,7 @@ public void TestLoadingWorksCorrectly()
 }
 ```
 
-## UI Tests
+## UI Automation Tests
 
 The third way of writing device tests is to use the UI automation provided by various tools or platforms. For example, you would write a test following the way a human would interact. For example, Appium.
 
