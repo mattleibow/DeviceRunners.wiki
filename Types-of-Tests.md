@@ -1,3 +1,7 @@
+There are 3 types of tests:
+
+* [Plain Unit Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests)
+
 ## Plain Unit Tests
 
 We have many tests that are just testing code that is not on a device. It all runs on the host. For example, our XAML unit tests. These tests are written using Xunit and run in VS/CLI and do _not_ have any app related code. 
