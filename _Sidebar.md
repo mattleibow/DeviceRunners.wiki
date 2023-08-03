@@ -2,6 +2,7 @@
 
 ## About
 * [Home](https://github.com/mattleibow/DeviceRunners/wiki/Home)
+* [Types of Tests](https://github.com/mattleibow/DeviceRunners/wiki/Types-of-Tests)
 
 ## Usage
 * [Getting Started](https://github.com/mattleibow/DeviceRunners/wiki/Getting-Started)   
