@@ -7,17 +7,17 @@ This guide covers testing Mac Catalyst applications using the DeviceRunners CLI 
 The DeviceRunners CLI tool provides a comprehensive test workflow for Mac Catalyst applications that handles installation, execution, and cleanup automatically.
 
 1. Build the app bundle for testing:  
-   ```bash
+   ```
    dotnet publish <path/to/app.csproj> -f net9.0-maccatalyst -r <runtime-identifier> -c Release
    ```
 
 2. Run the tests:  
-   ```bash
+   ```
    device-runners macos test --app <path/to/app.app> --results-directory <path/to/output>
    ```
 
 3. View test results in the output directory:  
-   ```bash
+   ```
    <path/to/output>/TestResults.xml
    ```
 

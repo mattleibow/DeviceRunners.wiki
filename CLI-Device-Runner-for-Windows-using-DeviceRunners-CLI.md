@@ -5,17 +5,17 @@ This guide covers testing Windows applications using the DeviceRunners CLI tool.
 ## Running Tests
 
 1. Build the app for testing:  
-   ```bash
+   ```
    dotnet publish <path/to/app.csproj> -f net9.0-windows10.0.19041.0 -c Release
    ```
 
 2. Run the tests:  
-   ```bash
+   ```
    device-runners windows test --app <path/to/app.[msix|exe]> --results-directory <path/to/output>
    ```
 
 3. View test results:  
-   ```bash
+   ```
    <path/to/output>/TestResults.xml
    ```
 
