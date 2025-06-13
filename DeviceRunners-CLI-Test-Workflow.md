@@ -1,5 +1,8 @@
 # DeviceRunners CLI Test Workflow
 
+> [!NOTE]
+> This documentation was partially generated using AI and may contain mistakes or be missing information. Please verify commands and procedures before use, and report any issues or improvements needed.
+
 This document provides detailed information about how the DeviceRunners CLI tool executes tests across different platforms. Understanding this workflow can help with troubleshooting and advanced configuration scenarios.
 
 ## General Test Workflow
