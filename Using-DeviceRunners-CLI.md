@@ -127,51 +127,6 @@ device-runners listen --port 16384 --non-interactive --connection-timeout 60 --d
 device-runners listen --port 16384 --results-file results.txt --non-interactive
 ```
 
-## CI/CD Integration
-
-### GitHub Actions Example
-
-```yaml
-- name: Run Tests
-  run: |
-    device-runners windows test \
-      --app artifacts/app.msix \
-      --results-directory test-results \
-      --output json
-```
-
-### Azure DevOps Example
-
-```yaml
-- script: |
-    device-runners android test \
-      --app $(Build.ArtifactStagingDirectory)/app.apk \
-      --results-directory $(Agent.TempDirectory)/test-results \
-      --output xml
-  displayName: 'Run Android Tests'
-```
-
-## Error Handling and Validation
-
-The CLI tool provides comprehensive error handling:
-
-### Pre-Execution Validation
-- File existence and permissions
-- Platform compatibility
-- Required tools and dependencies
-- Network port availability
-
-### Runtime Error Management
-- Application installation failures
-- Launch errors and timeout handling
-- Network communication issues
-- Resource cleanup on failure
-
-### Exit Codes
-- **0**: Success (all tests passed)
-- **1**: Test failures or execution errors
-- **2**: Configuration or validation errors
-
 ## Additional Resources
 
 For more detailed information about the internal workflow and architecture:
