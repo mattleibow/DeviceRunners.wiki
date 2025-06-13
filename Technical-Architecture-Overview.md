@@ -1,5 +1,8 @@
 # DeviceRunners Technical Architecture Overview
 
+> [!NOTE]
+> This documentation was partially generated using AI and may contain mistakes or be missing information. Please verify commands and procedures before use, and report any issues or improvements needed.
+
 This page provides a comprehensive technical overview of all DeviceRunners components, features, and architectures. This serves as a reference for understanding the entire ecosystem before diving into specific documentation.
 
 ## Overview
